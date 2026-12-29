@@ -15,6 +15,11 @@ Turn a browser `.har` file into a local mock HTTP server.
 
 DevTools → Network → Preserve log → Save all as HAR with content.
 
+## Try it without your own HAR
+
+    har-mock examples/sample.har --port 8080
+    curl http://127.0.0.1:8080/api/hello
+
 ## License
 
 MIT
