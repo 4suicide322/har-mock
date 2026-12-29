@@ -23,6 +23,13 @@ DevTools → Network → Preserve log → Save all as HAR with content.
 
 ![demo](docs/demo1.png)
 
+## More options
+
+    har-mock file.har --routes          # list recorded routes and exit
+    har-mock file.har --delay 500       # add 500ms delay to every response
+
+When the server is running, open http://127.0.0.1:8080/__routes to see all recorded routes.
+
 ## License
 
 MIT
