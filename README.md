@@ -19,6 +19,8 @@ DevTools → Network → Preserve log → Save all as HAR with content.
 
     har-mock examples/sample.har --port 8080
     curl http://127.0.0.1:8080/api/hello
+	
+	![demo](docs/demo.png)
 
 ## License
 
